@@ -201,7 +201,7 @@ I believe in:
 
 I am interested in international opportunities, technical collaboration, and knowledge sharing in software engineering, architecture, and financial technology.
 
-<!-- Add your LinkedIn and portfolio links here -->
+ LinkedIn : https://www.linkedin.com/in/marwa-belhadj-05436543/
 
 ---
 
